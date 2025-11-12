@@ -80,3 +80,6 @@ source/presentation-marp.html
 # Keep source Markdown in git:
 # source/presentation-marp.md ← This STAYS in git
 *.~lock.*
+
+# Reference material from obsidian_sbb (copied for local use, don't version)
+reference/
