@@ -40,6 +40,29 @@ venv/
 ENV/
 .venv
 
+# Python testing/linting caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+.tox/
+
+# Python coverage
+.coverage
+.coverage.*
+htmlcov/
+*.cover
+.hypothesis/
+
+# Python packaging
+*.egg
+*.egg-info/
+.eggs/
+dist/
+build/
+pip-log.txt
+pip-delete-this-directory.txt
+
 # LaTeX
 *.aux
 *.log
@@ -82,4 +105,5 @@ source/presentation-marp.html
 *.~lock.*
 
 # Reference material from obsidian_sbb (copied for local use, don't version)
-reference/
+# NOTE: If you want to version reference/, comment out the line below
+# reference/

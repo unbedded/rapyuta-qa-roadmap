@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>2. Background & STAR Stories</title>
+    <style>
+        @page { size: letter; margin: 0.5in; }
+        body { font-family: 'Consolas', 'Monaco', monospace; font-size: 7.5pt; line-height: 1.2; margin: 0; padding: 0; }
+        .container { column-count: 2; column-gap: 0.3in; }
+        h1 { text-align: center; font-size: 14pt; margin: 0 0 8px 0; padding: 4px; background: #333; color: white; column-span: all; }
+        h2 { font-size: 10pt; margin: 6px 0 3px 0; padding: 2px 4px; background: #e8f4f8; border-left: 4px solid #0284c7; }
+        h3 { font-size: 8pt; margin: 3px 0 2px 0; font-weight: bold; color: #059669; }
+        ul { margin: 1px 0; padding-left: 12px; }
+        li { margin: 0.5px 0; font-size: 7pt; }
+        .key { background: #fef3c7; padding: 2px; margin: 2px 0; border: 2px solid #f59e0b; font-size: 7pt; }
+        .good { color: #059669; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <h1>2. Background & STAR Stories</h1>
+    <div class="container">
+
+        <h2>"Tell Me About Your QA Exp" (90s)</h2>
+        <ul>
+            <li><b>TDD:</b> Love TDD, GTest all C++, XML reporting, CMake/CTest, 238/238 coverage, pioneered AI-assisted TDD before ClaudeCode</li>
+            <li><b>Functional Safety:</b> ESI V-model for TÜV cert (IEC 61010), req tracing, verification matrices, FMEA</li>
+            <li><b>HW Testing:</b> 20×20m ROS workcell, 6-DOF/OTTO-100/LQR/OptiTrack for SLAM. PreAct LiDAR AEB: 8m VRU, 95%+ accuracy, TRB 2024 pub</li>
+            <li><b>Agile:</b> Jira epics→testable tasks+unit tests, code review, branching, Docker, test automation = DoD</li>
+            <li><b>Close:</b> Testing HUGE focus throughout career. Now focusing exclusively on QA for robotics</li>
+        </ul>
+
+        <h2>⭐ STAR Stories (Pick 2-3)</h2>
+
+        <h3>0. movie_db_qa (LEAD!)</h3>
+        <ul>
+            <li><b>S:</b> Rapyuta take-home QA assignment</li>
+            <li><b>T:</b> Demo pro QA skills in 16hrs</li>
+            <li><b>A:</b> BVA/EP/Decision Tables, pytest+Playwright+POM, exploratory testing, <span class="good">GitHub Actions CI/CD</span></li>
+            <li><b>R:</b> <span class="good">Exceeded reqs</span> - BUILT CI not just described!</li>
+        </ul>
+
+        <h3>1. TDD w/ GTest</h3>
+        <ul>
+            <li><b>S:</b> Building reliable C++ robotics 20+ yrs</li>
+            <li><b>T:</b> Code quality, confident refactoring</li>
+            <li><b>A:</b> Tests FIRST, GTest XML, CMake/CTest, 238/238, AI-assisted framework (2023, pre-ClaudeCode)</li>
+            <li><b>R:</b> Fewer bugs, faster dev, validated later</li>
+            <li><b>KEY:</b> "I LOVE TDD! Pioneered AI-assisted before commercial tools existed"</li>
+        </ul>
+
+        <h3>2. Customer Accept + CE Safety (ESI) ⭐ THE MAN</h3>
+        <ul>
+            <li><b>S:</b> Next-gen MLCC tester (150k/hr→1M/hr) for Japanese customer</li>
+            <li><b>T:</b> <span class="good">THE MAN in charge</span> of Customer Acceptance Testing IN JAPAN + EN61010 CE safety cert</li>
+            <li><b>A:</b> <span class="good">Responsible for acceptance testing</span> w/ Japanese customers, EN61010 CE safety validation, V-model (req tracing→validation), FMEA, verification matrices</li>
+            <li><b>R:</b> <span class="good">System passed customer acceptance</span>, EN61010 CE cert achieved, deployed to Japan w/ 566% throughput (150k→1M/hr)</li>
+            <li><b>KEY:</b> "THE MAN for customer acceptance IN JAPAN + CE safety - connects to Rapyuta Japanese customers!"</li>
+        </ul>
+
+        <h3>3. HWIL ROS Workcell AR/VR SLAM ⭐ THE MAN</h3>
+        <ul>
+            <li><b>S:</b> AR/VR glasses needed SLAM regression testing (localization/mapping) + <span class="good">TÜV safety buyoff</span></li>
+            <li><b>T:</b> <span class="good">THE MAN in charge</span> of building HWIL ROS workcell + system buyoff for TÜV compliance</li>
+            <li><b>A:</b> <span class="good">THE MAN in charge</span> - built 20×20m ROS1 workcell: 6-DOF arm, OTTO-100 AMR, LQR/OptiTrack, CV for 3D SLAM, repeatable trajectories. <span class="good">In charge of TÜV safety buyoff</span></li>
+            <li><b>R:</b> HWIL regression platform for AR/VR SLAM validation + <span class="good">TÜV safety cert achieved</span></li>
+            <li><b>KEY:</b> "THE MAN in charge of HWIL ROS workcell - robotics HW, control, CV, TÜV buyoff"</li>
+        </ul>
+
+        <h3>4. Phase Gate QA (PreAct) ⭐ DID ALL QA</h3>
+        <ul>
+            <li><b>S:</b> Immature POC → 5 customer-facing phase gate demos</li>
+            <li><b>T:</b> <span class="good">Execute ALL QA validation</span> at each phase gate</li>
+            <li><b>A:</b> <span class="good">Did all QA work:</span> validation testing at 5 gates, ROS2 profiling/testing (8fps→unusable), debug/validate optimization, integration testing, vendor validation ($50k+)</li>
+            <li><b>R:</b> Passed all 5 gates through QA validation, 87.5% perf improvement validated, 6-vehicle production fleet</li>
+            <li><b>KEY:</b> "Owned ALL QA validation - testing was critical path to production"</li>
+        </ul>
+
+        <h3>5. LiDAR AEB/VRU Validation ⭐ PURE QA</h3>
+        <ul>
+            <li><b>S:</b> LiDAR integrated into AEB-VRU collision detection</li>
+            <li><b>T:</b> Validate system perf against Euro NCAP protocols</li>
+            <li><b>A:</b> <span class="good">Executed controlled automotive integration tests</span> w/ UMTRI at Mcity, validated CV algorithms vs Euro NCAP across platforms, tested pedestrian/cyclist day/night up to 40 km/h</li>
+            <li><b>R:</b> 8m VRU detection w/ <span class="good">95%+ accuracy</span> in challenging conditions, validated all Euro NCAP scenarios, <span class="good">published TRB 2024</span></li>
+            <li><b>KEY:</b> "Pure validation/testing - Euro NCAP compliance, published research results"</li>
+        </ul>
+
+        <h3>6. Factory Visits (EMPATHY PROOF!)</h3>
+        <ul>
+            <li><b>S:</b> Systems deployed worldwide (Japan, etc)</li>
+            <li><b>T:</b> Ensure works for real operators</li>
+            <li><b>A:</b> Traveled overseas, talked w/ operators, observed workflows, understood pain points</li>
+            <li><b>R:</b> <span class="good">Highlight of career</span> - testing isn't about code, it's about HUMANS using system</li>
+            <li><b>KEY:</b> Empathy in action! Relevant for Rapyuta warehouse operators</li>
+        </ul>
+
+        <h3>7. Japanese Collaboration</h3>
+        <ul>
+            <li><b>S:</b> 20+ yrs ESI Japanese customer support</li>
+            <li><b>T:</b> Effective cross-cultural collab</li>
+            <li><b>A:</b> Adapted comms, built relationships, learning language</li>
+            <li><b>R:</b> 26+ yrs successful collab (Tokyo/India team!)</li>
+        </ul>
+
+        <h2>"Why QA Now?"</h2>
+        <ul>
+            <li><b>NOT transitioning TO QA</b> - been doing it throughout career</li>
+            <li><b>Changing FOCUS:</b> Multi-hat systems eng → dedicated QA</li>
+            <li><b>Advantage:</b> Systems eng background = understand HW/SW boundaries, anticipate failures pure SW QA might miss</li>
+            <li><b>Proof:</b> movie_db_qa shows can deliver modern QA work</li>
+            <li><b>Now:</b> Apply expertise full-time to robotics QA</li>
+        </ul>
+
+    </div>
+</body>
+</html>

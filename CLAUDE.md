@@ -26,12 +26,19 @@
    - Update as tasks complete
    - Never delete completed phases
 
-2. **README_WORKFLOW.md** - How this framework works
-   - Directory structure
+2. **README.md** - Project-specific context and file structure
+   - What this presentation is about (Rapyuta QA Architecture)
+   - Directory structure with descriptions of what each folder contains
+   - Key files to know (working files vs reference files)
+   - Presentation structure (30 slides, timing, themes)
+   - Current status and blockers
+
+3. **README_WORKFLOW.md** - How this framework works (generic guide)
    - Build commands (`make marp`, `make clean`)
    - Workflow patterns
+   - MARP framework usage
 
-3. **Makefile** - Build automation and capability discovery
+4. **Makefile** - Build automation and capability discovery
    - `make marp` - Generate HTML + PDF presentation (PRIMARY)
    - `make clean` - Remove generated artifacts
    - `make help` - **IMPORTANT:** Shows ALL commands including image generation

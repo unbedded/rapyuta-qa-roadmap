@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>5. Analytical Thinking</title>
+    <style>
+        @page { size: letter; margin: 0.5in; }
+        body { font-family: 'Consolas', 'Monaco', monospace; font-size: 7.5pt; line-height: 1.2; margin: 0; padding: 0; }
+        .container { column-count: 2; column-gap: 0.3in; }
+        h1 { text-align: center; font-size: 14pt; margin: 0 0 8px 0; padding: 4px; background: #333; color: white; column-span: all; }
+        h2 { font-size: 10pt; margin: 6px 0 3px 0; padding: 2px 4px; background: #e8f4f8; border-left: 4px solid #0284c7; }
+        h3 { font-size: 8pt; margin: 3px 0 2px 0; font-weight: bold; color: #059669; }
+        ul { margin: 1px 0; padding-left: 12px; }
+        li { margin: 0.5px 0; font-size: 7pt; }
+        .key { background: #fef3c7; padding: 2px; margin: 2px 0; border: 2px solid #f59e0b; font-size: 7pt; }
+        .critical { background: #fee2e2; padding: 3px; margin: 3px 0; border: 2px solid #dc2626; font-size: 7.5pt; font-weight: bold; }
+        .good { color: #059669; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <h1>5. Analytical Thinking</h1>
+    <div class="container">
+
+        <h2>Complex Problem Approach</h2>
+        <ul>
+            <li><b>1. Understand:</b> Actual issue? Desired outcome? Constraints?</li>
+            <li><b>2. Break down:</b> Decompose complex→smaller manageable pieces</li>
+            <li><b>3. Prioritize:</b> Critical path? What can wait?</li>
+            <li><b>4. Analyze trade-offs:</b> Every solution has costs + benefits - evaluate explicitly</li>
+            <li><b>5. Prototype/test:</b> Validate assumptions before committing</li>
+            <li><b>6. Iterate:</b> Use feedback to refine</li>
+        </ul>
+
+        <div class="key">
+        <b>DeepX example:</b> Fleet perf degraded. Didn't immediately optimize code. First: measured (profiling), isolated bottleneck (ROS2 node graph), validated hypothesis (controlled tests), implemented fix, tested thoroughly. Result: 87.5% improvement
+        </div>
+
+        <h2>Quality vs Speed (EMPATHY-DRIVEN!)</h2>
+
+        <h3>Rapyuta values guide approach - especially empathy:</h3>
+        <ul>
+            <li>Yes, be <span class="good">fearless & driven</span> to meet deadlines</li>
+            <li>But in context of empathy: <span class="good">advocate for operators</span> using robots + customers relying on them</li>
+        </ul>
+
+        <h3>My approach - DATA-DRIVEN & METHODICAL:</h3>
+
+        <ul>
+            <li><b>1. Quantify risk:</b> Actual impact? Safety issue? Perf degradation? User frustration? Use DATA not opinions</li>
+            <li><b>2. Business context:</b> Urgency? <span class="critical">Deployment scale?</span>
+                <ul>
+                    <li>Quick demo for 1 customer?</li>
+                    <li>Installed into 100 field locations?</li>
+                    <li>Cost of delay vs cost of failure changes w/ scale!</li>
+                </ul>
+            </li>
+            <li><b>3. Propose alternatives:</b>
+                <ul>
+                    <li>Reduce scope instead of quality?</li>
+                    <li>Staged rollout w/ monitoring?</li>
+                    <li>Automate critical tests to buy time?</li>
+                </ul>
+            </li>
+            <li><b>4. Hard decisions w/ methodology:</b> <span class="good">FMEA's RPN</span>
+                <ul>
+                    <li><b>RPN = Severity × Occurrence × Detection</b></li>
+                    <li>Bad bug you can't observe→lives in system causing chaos!</li>
+                    <li>Detection matters!</li>
+                    <li>Removes emotion from debate</li>
+                </ul>
+            </li>
+            <li><b>5. Advocate for empathy:</b> QA represents users not in room. If shipping frustrates operators or causes failures→push back w/ data</li>
+            <li><b>6. Be pragmatic:</b> Not everything needs 100%. Safety-critical? No shortcuts. Non-critical? Risk-based prioritization</li>
+        </ul>
+
+        <h2>RPN Examples:</h2>
+
+        <ul>
+            <li><b>Bug A:</b> Robot crashes on startup
+                <ul>
+                    <li><span class="critical">Showstopper</span> (sev=10) × rare (2) × easy detect (2) = <b>RPN 40</b></li>
+                    <li>Must fix, but you'll catch fast</li>
+                </ul>
+            </li>
+            <li><b>Bug B:</b> Robot occasionally drops items
+                <ul>
+                    <li><span class="good">Workaround exists</span> (operator can retry, sev=5) × common (8) × hard detect (9) = <b class="critical">RPN 360</b></li>
+                    <li><span class="critical">HIGHER PRIORITY!</span> Silent chaos - operators frustrated but won't report as "broken"</li>
+                </ul>
+            </li>
+            <li><b>Bug C:</b> UI cosmetic issue
+                <ul>
+                    <li><span class="good">Full workaround</span> (sev=2) × constant (10) × obvious (1) = <b>RPN 20</b></li>
+                    <li>Ship it, fix later</li>
+                </ul>
+            </li>
+        </ul>
+
+        <div class="key">
+        <b>Key Q for severity:</b> Can user work around it or is it showstopper? Factors directly into empathy - understanding operator impact
+        </div>
+
+        <h2>Business Context Changes Everything:</h2>
+
+        <ul>
+            <li><b>Demo for 1 customer next week:</b> Bug B might be acceptable w/ monitoring - can watch + hot-patch if needed</li>
+            <li><b>Deploying to 100 field locations:</b> Bug B is <span class="critical">CRITICAL</span> - can't monitor 100 sites 24/7, frustrated operators at scale = business impact. Must fix before deployment</li>
+        </ul>
+
+        <h2>Close w/ Values:</h2>
+
+        <div class="critical">
+        Key: Be <b>fearless in advocating for quality</b> while <b>driven by data & methodology</b>, not just gut feeling. That's empathy in action - understanding impact on real people using our robots
+        </div>
+
+        <div class="key">
+        <b>V-model exp:</b> Shortcuts in testing cost more later. TÜV cert: no compromises - systematic validation required. Non-safety features: pragmatic about coverage based on RPN analysis
+        </div>
+
+    </div>
+</body>
+</html>

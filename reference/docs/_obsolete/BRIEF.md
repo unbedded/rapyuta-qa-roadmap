@@ -1,0 +1,11 @@
+# TODO - this is stale for QA
+
+# Application Summary - Rapyuta Robotics
+
+**Spencer Barrett - Software Engineer, Robotics Control Systems**
+
+Spencer Barrett brings a unique combination of foundational robotics research and production-scale multi-robot coordination experience that directly aligns with Rapyuta's mission of automating "demanding, dirty, and dangerous" jobs. Beginning with undergraduate research at Carnegie Mellon's Field Robotics Center on the pioneering NAVLAB 1 autonomous vehicle project, Spencer has built a distinguished 20+ year career delivering distributed control systems and managing autonomous robot deployments in real-world environments.
+
+His recent leadership achievements include transforming a crude collision detection demonstration into a production 6-vehicle autonomous fleet (87.5% performance improvement) and managing a 20×20m autonomous ROS robotic workcell with precision multi-robot coordination. Since 2022, Spencer has pioneered AI-accelerated development workflows that multiply engineering productivity, creating comprehensive AI-assisted development frameworks that convert requirements into tested code - methodology later validated by major commercial AI coding tools. This combination of hands-on distributed intelligence systems experience, cutting-edge AI development capabilities, and extensive ROS2 optimization provides exactly the innovation mindset and technical expertise needed for advancing Rapyuta's ALICA framework and next-generation multi-robot coordination systems.
+
+A critical differentiator is Spencer's 26+ years of successful Japanese engineering collaboration, providing essential cultural integration capabilities for Rapyuta's Tokyo-based operations. His combination of technical depth (9 patents filed, 6 issued), production system delivery experience, and proven Japanese partnership success positions him to contribute immediately to Rapyuta's distributed intelligence initiatives while enabling seamless cross-cultural team collaboration.

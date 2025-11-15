@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>4. Scenarios</title>
+    <style>
+        @page { size: letter; margin: 0.5in; }
+        body { font-family: 'Consolas', 'Monaco', monospace; font-size: 7.5pt; line-height: 1.2; margin: 0; padding: 0; }
+        .container { column-count: 2; column-gap: 0.3in; }
+        h1 { text-align: center; font-size: 14pt; margin: 0 0 8px 0; padding: 4px; background: #333; color: white; column-span: all; }
+        h2 { font-size: 10pt; margin: 6px 0 3px 0; padding: 2px 4px; background: #e8f4f8; border-left: 4px solid #0284c7; }
+        h3 { font-size: 8pt; margin: 3px 0 2px 0; font-weight: bold; color: #059669; }
+        ul { margin: 1px 0; padding-left: 12px; }
+        li { margin: 0.5px 0; font-size: 7pt; }
+        .key { background: #fef3c7; padding: 2px; margin: 2px 0; border: 2px solid #f59e0b; font-size: 7pt; }
+    </style>
+</head>
+<body>
+    <h1>4. Scenario Frameworks</h1>
+    <div class="container">
+
+        <h2>Scenario 1: Test Robot Picking System</h2>
+
+        <h3>Framework (2-3 min):</h3>
+        <ul>
+            <li><b>1. Clarify reqs:</b> Objects? Environment? Success criteria (accuracy, cycle time, safety)?</li>
+            <li><b>2. Test phases:</b>
+                <ul>
+                    <li><b>Unit:</b> Components isolated - gripper, vision detection, motion planning</li>
+                    <li><b>Integration:</b> Component interactions - vision triggers gripper? motion planning accounts for gripper constraints?</li>
+                    <li><b>System:</b> End-to-end pick in controlled env w/ known objects/positions</li>
+                    <li><b>Acceptance:</b> Real-world variability - orientations, lighting, occlusions</li>
+                </ul>
+            </li>
+            <li><b>3. Test dimensions:</b>
+                <ul>
+                    <li>Functional: Does it pick correctly?</li>
+                    <li>Performance: Cycle time? Throughput reqs?</li>
+                    <li>Safety: E-stop, collision avoidance, force limits</li>
+                    <li>Reliability: Long-term w/o degradation</li>
+                    <li>Edge cases: Unusual objects, failures (gripper jam, vision occlusion)</li>
+                </ul>
+            </li>
+            <li><b>4. Automation:</b>
+                <ul>
+                    <li>Automate regression in sim - fast feedback</li>
+                    <li>Automate unit/integration - run continuously in CI</li>
+                    <li>Manual exploratory for new scenarios</li>
+                    <li>HWIL before deploying to physical robots</li>
+                </ul>
+            </li>
+        </ul>
+
+        <div class="key">
+        <b>From TFS exp:</b> Repeatability crucial for HW testing - need controlled envs + precise positioning for reliable results
+        </div>
+
+        <h2>Scenario 2: Debug Intermittent Failures</h2>
+
+        <h3>Framework (2-3 min):</h3>
+        <ul>
+            <li><b>1. Reproduce:</b>
+                <ul>
+                    <li>Identify patterns: Specific times? Conditions?</li>
+                    <li>Collect data: Logs, sensor data, system state</li>
+                    <li>Use ROS bag files to record failure scenarios for playback</li>
+                </ul>
+            </li>
+            <li><b>2. Isolate variables:</b>
+                <ul>
+                    <li>HW or SW? (Swap components if possible)</li>
+                    <li>Environmental? (Temp, lighting, obstacles)</li>
+                    <li>Communication? (Network latency, packet loss, CAN bus errors)</li>
+                    <li>Timing/race conditions? (Multi-threaded interactions)</li>
+                </ul>
+            </li>
+            <li><b>3. Systematic debug:</b>
+                <ul>
+                    <li>Add instrumentation + detailed logging</li>
+                    <li>Test components in isolation</li>
+                    <li>Use monitoring (top, htop, rqt_graph for ROS)</li>
+                    <li>Review recent changes in version control</li>
+                </ul>
+            </li>
+            <li><b>4. Root cause:</b>
+                <ul>
+                    <li>Form hypothesis, test, iterate</li>
+                    <li>Document findings as you go</li>
+                    <li>Implement fix + validation test</li>
+                </ul>
+            </li>
+            <li><b>5. Prevention:</b>
+                <ul>
+                    <li>Add regression test to prevent recurrence</li>
+                    <li>Improve monitoring/alerting</li>
+                    <li>Update docs for future reference</li>
+                </ul>
+            </li>
+        </ul>
+
+        <div class="key">
+        <b>Real example:</b> DeepX fleet degraded to 8fps intermittently. Systematic ROS2 profiling identified bottleneck in node graph. After optimization + thorough testing: 87.5% improvement, deployed to 6 vehicles
+        </div>
+
+        <h2>Scenario 3: Prioritize Test Coverage</h2>
+
+        <h3>Framework (2 min):</h3>
+        <ul>
+            <li><b>1. Risk assessment:</b>
+                <ul>
+                    <li>Safety-critical FIRST - no compromise</li>
+                    <li>User-facing features next - high visibility</li>
+                    <li>Complex logic prone to bugs</li>
+                    <li>Frequently used code paths</li>
+                </ul>
+            </li>
+            <li><b>2. Testing pyramid:</b>
+                <ul>
+                    <li>MANY unit tests (fast, isolated, cheap)</li>
+                    <li>FEWER integration tests (slower, more setup)</li>
+                    <li>FEW system tests (expensive, slow, high value)</li>
+                </ul>
+            </li>
+            <li><b>3. Coverage strategy:</b>
+                <ul>
+                    <li>Start w/ happy path + critical error cases</li>
+                    <li>Add edge cases based on risk</li>
+                    <li>Balance coverage vs time constraints</li>
+                </ul>
+            </li>
+            <li><b>4. Practical constraints:</b>
+                <ul>
+                    <li>Timeline pressure</li>
+                    <li>Resource availability (test HW, people)</li>
+                    <li>Technical debt (is code testable?)</li>
+                </ul>
+            </li>
+        </ul>
+
+        <div class="key">
+        <b>PreAct AEB example:</b> Safety testing got 100% priority - validated every scenario extensively before performance optimization tests
+        </div>
+
+        <h2>Scenario 4: Manual vs Automated Testing</h2>
+
+        <h3>Framework (2 min):</h3>
+        <ul>
+            <li><b>Automate:</b>
+                <ul>
+                    <li>Regression tests (run repeatedly)</li>
+                    <li>Unit tests (run on every commit)</li>
+                    <li>Simulation bulk testing (thousands of scenarios)</li>
+                    <li>API tests (functional + error handling)</li>
+                    <li>Performance baselines</li>
+                </ul>
+            </li>
+            <li><b>Manual:</b>
+                <ul>
+                    <li>Exploratory testing (discover unknowns)</li>
+                    <li>Usability testing (human judgment)</li>
+                    <li>Final HW validation (one-off scenarios)</li>
+                    <li>Edge cases not worth automating</li>
+                    <li>New features (before patterns emerge)</li>
+                </ul>
+            </li>
+            <li><b>Hybrid approach:</b>
+                <ul>
+                    <li>Use sim for bulk coverage (fast, cheap)</li>
+                    <li>Use HW for critical paths (real-world validation)</li>
+                    <li>Automate high-frequency tests</li>
+                    <li>Manual for one-off validation</li>
+                    <li>ROI thinking: cost to automate vs value</li>
+                </ul>
+            </li>
+        </ul>
+
+        <div class="key">
+        <b>Key:</b> Sim gives broad coverage, HWIL gives real-world confidence. Use both strategically
+        </div>
+
+    </div>
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>3. Technical Deep Dive</title>
+    <style>
+        @page { size: letter; margin: 0.5in; }
+        body { font-family: 'Consolas', 'Monaco', monospace; font-size: 7.5pt; line-height: 1.2; margin: 0; padding: 0; }
+        .container { column-count: 2; column-gap: 0.3in; }
+        h1 { text-align: center; font-size: 14pt; margin: 0 0 8px 0; padding: 4px; background: #333; color: white; column-span: all; }
+        h2 { font-size: 10pt; margin: 6px 0 3px 0; padding: 2px 4px; background: #e8f4f8; border-left: 4px solid #0284c7; }
+        h3 { font-size: 8pt; margin: 3px 0 2px 0; font-weight: bold; color: #059669; }
+        ul { margin: 1px 0; padding-left: 12px; }
+        li { margin: 0.5px 0; font-size: 7pt; }
+        .key { background: #fef3c7; padding: 2px; margin: 2px 0; border: 2px solid #f59e0b; font-size: 7pt; }
+    </style>
+</head>
+<body>
+    <h1>3. Technical Deep Dive</h1>
+    <div class="container">
+
+        <h2>Testing Frameworks</h2>
+        <ul>
+            <li><b>GTest (C++):</b> Primary for all C++ w/ TDD. Fixtures, EXPECT/ASSERT, parametrized, suites, XML reporting, CMake/CTest integration</li>
+            <li><b>pytest (Python):</b> Fixtures, parametrize, markers (xfail/skip), pytest-html, pytest-cov, POM pattern</li>
+            <li><b>CTest:</b> Multi-lang projects, 238/238 coverage achieved</li>
+            <li><b>Playwright:</b> Browser automation, modern async API, POM in movie_db_qa</li>
+            <li><b>rostest:</b> ROS node testing</li>
+        </ul>
+
+        <h2>Methodologies</h2>
+        <ul>
+            <li><b>Black-box:</b> I/O validation w/o code knowledge. EP + BVA for test design</li>
+            <li><b>White-box:</b> Code structure/path testing. Coverage (line/branch/path), edge cases</li>
+            <li><b>Regression:</b> Critical for robotics! Every change validates existing functionality</li>
+            <li><b>TDD:</b> Preferred - write tests FIRST, then impl. Better API design, immediate feedback</li>
+            <li><b>BDD:</b> Gherkin syntax, user story-based</li>
+            <li><b>BVA:</b> Boundary Value Analysis (pagination limits)</li>
+            <li><b>EP:</b> Equivalence Partitioning (filter categories)</li>
+            <li><b>Decision Tables:</b> Combined filter scenarios</li>
+        </ul>
+
+        <div class="key">
+        movie_db_qa: Applied BVA/EP/Decision Tables, risk-based prioritization (Critical/High only)
+        </div>
+
+        <h2>Agile/SCRUM</h2>
+        <ul>
+            <li><b>Sprint:</b> Bi-weekly cycles</li>
+            <li><b>Ceremonies:</b> Planning (epics→stories), dailies, reviews (demo), retros (process improvement)</li>
+            <li><b>Tools:</b> Confluence for stories/tasks/backlog</li>
+            <li><b>DoD:</b> Test automation part of Definition of Done</li>
+            <li><b>QA in Agile:</b> Early involvement in planning, continuous testing (not end), quick feedback loops</li>
+        </ul>
+
+        <h2>ROS Testing</h2>
+        <ul>
+            <li><b>Unit:</b> Test individual nodes w/ rostest, mock sub/pub</li>
+            <li><b>Integration:</b> Multi-node interactions, msg passing, services, actions</li>
+            <li><b>Bag files:</b> Record rosbag scenarios, playback for reproducible tests. Critical for intermittent issues</li>
+            <li><b>Simulation:</b> Gazebo before HW, faster iteration, safer edge cases</li>
+            <li><b>HWIL:</b> TFS workcell example - automated regression for SLAM in controlled physical env</li>
+        </ul>
+
+        <h2>API Testing</h2>
+        <ul>
+            <li><b>HTTP APIs:</b> pytest + requests library</li>
+            <li><b>REST:</b> GET/POST/PUT/DELETE validation</li>
+            <li><b>Test dimensions:</b> Functional (correct response), Error handling (400/500 codes), Performance (response time), Security (auth/validation)</li>
+            <li><b>movie_db_qa:</b> Built comprehensive API test suite w/ BVA/EP for query params</li>
+        </ul>
+
+        <h2>CI/CD</h2>
+        <ul>
+            <li><b>GitHub Actions:</b> Built CI/CD pipeline in movie_db_qa</li>
+            <li><b>Jenkins:</b> Familiar - industry standard</li>
+            <li><b>Docker:</b> Containerization for consistent test envs</li>
+            <li><b>Strategy:</b> Run tests on every commit, fast feedback, automated regression</li>
+        </ul>
+
+        <h2>Quick Method Comparison</h2>
+        <ul>
+            <li><b>BVA vs EP:</b> BVA tests boundaries (0,1,99,100,101 for 1-100), EP tests one rep from each group (child/adult/senior)</li>
+            <li><b>Black vs White:</b> Black = test w/o code (functional, user perspective), White = test w/ code knowledge (coverage, branch logic)</li>
+            <li><b>TDD:</b> Forces interface thinking FIRST, confidence to refactor, tests = living docs, fewer prod bugs</li>
+            <li><b>HWIL:</b> HW-In-the-Loop = test w/ REAL sensors/actuators, catches issues sim misses (noise, timing, physical)</li>
+        </ul>
+
+    </div>
+</body>
+</html>

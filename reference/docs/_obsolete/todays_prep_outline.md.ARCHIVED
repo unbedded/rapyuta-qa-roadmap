@@ -1,0 +1,311 @@
+# Today's Interview Prep Outline - Oct 30, 2025
+
+**Interview:** Tonight 7:30 PM PDT (11:30 AM JST Oct 31)
+**Time Available:** ~8 hours
+**Goal:** Focused, high-impact prep - quality over quantity!
+
+---
+
+## 🎯 **Core Message for Interview**
+
+"I'm a systems engineer who has been doing QA work throughout my entire career - testing has been a HUGE focus. I love TDD, use GTest for all my C++ projects, and have extensive experience with functional safety, unit validation, and system validation. I just completed your take-home QA automation project scoring 91/100. Now I'm ready to focus exclusively on quality engineering for robotics."
+
+---
+
+## 📅 **8-Hour Prep Schedule**
+
+### **BLOCK 1: Foundation Review (2 hours) - 10:00 AM - 12:00 PM**
+
+#### **Hour 1: Movie_db_qa Project Deep Dive (10:00-11:00 AM)**
+- [ ] Read `/home/preact/sw/job/rapyuta/movie_db_qa/README.md`
+- [ ] Review `docs/test-strategy.md` - Your QA methodology
+- [ ] Review `docs/test-cases.md` - Your 8 test cases with WHY
+- [ ] Look at `tests/test_foundation.py` - Your pytest implementation
+- [ ] Review defects found in `artifacts/defect-manual-reports/`
+- [ ] **Practice talking about it** - 3 min elevator pitch
+
+**Key Points to Memorize:**
+- 91/100 score
+- 8 test cases (2 passing, 4 xfail, 1 xpass, 1 skip)
+- 5 defects found (2 known + 3 NEW through exploratory testing)
+- BVA, EP, Decision Tables applied
+- pytest + Playwright + Page Object Model
+- GitHub Actions CI/CD IMPLEMENTED (exceeded requirement!)
+
+#### **Hour 2: Your QA Experience Audit (11:00 AM - 12:00 PM)**
+- [ ] Review your resume - highlight ALL QA-related work
+- [ ] Document TDD/GTest experience (which projects?)
+- [ ] Document Agile/SCRUM experience (bi-weekly sprints, Confluence)
+- [ ] Document functional safety work (which standards? IEC 61010?)
+- [ ] Document unit/system validation examples
+- [ ] Create timeline of QA work across your career
+
+**Output:** List of concrete QA examples with metrics/outcomes
+
+---
+
+### **BLOCK 2: STAR Stories Preparation (2 hours) - 12:30 PM - 2:30 PM**
+
+#### **Hour 3: Craft & Practice Stories (12:30-1:30 PM)**
+
+Write out and practice these 7 stories (say them OUT LOUD!):
+
+**Story 0: Movie_db_qa (LEAD STORY!) ⭐⭐⭐**
+- S: Rapyuta take-home QA automation assignment
+- T: Demonstrate professional QA skills in 16 hours
+- A: Applied BVA/EP/Decision Tables, built pytest+Playwright framework, found 3 NEW defects, implemented CI/CD
+- R: 91/100 score, exceeded requirements
+- **Practice pitch:** 2-3 minutes
+
+**Story 1: TDD with GTest (C++ Projects)**
+- S: Needed reliable C++ codebase for [which project?]
+- T: Ensure code quality through test-driven development
+- A: Used GTest for ALL C++ projects, wrote tests FIRST, achieved [X%] coverage
+- R: [What outcome? Fewer bugs? Faster refactoring?]
+- **Practice pitch:** 2 minutes
+
+**Story 2: Functional Safety & Validation (V-model at ESI)**
+- S: ESI laser drilling system needed TÜV certification under IEC 61010
+- T: Lead formal testing through certification process
+- A: V-model process, unit validation → integration → system validation, FMEA, verification matrices, managed 25-engineer team
+- R: TÜV certification achieved, system deployed to market
+- **Practice pitch:** 2-3 minutes
+
+**Story 3: Agile/SCRUM Experience**
+- S: [Which project used Agile?] needed structured development process
+- T: Deliver quality software in bi-weekly sprint cycles
+- A: Participated in bi-weekly sprints, used Confluence for agile planning, sprint planning/review/retro, test automation in DoD
+- R: [What outcome? Faster delivery? Better quality?]
+- **Practice pitch:** 2 minutes
+
+**Story 4: HWIL Testing (TFS Workcell)**
+- S: TFS needed regression testing for SLAM devices
+- T: Build reliable automated testing platform
+- A: 20×20m autonomous ROS workcell, OptiTrack feedback, repeatable test execution
+- R: Reliable regression testing for production validation
+- **Practice pitch:** 2 minutes
+
+**Story 5: Performance Testing & Debugging (DeepX)**
+- S: DeepX fleet degraded to 8fps (unusable)
+- T: Identify bottleneck through systematic testing
+- A: ROS2 profiling, performance testing, validated optimization
+- R: 87.5% improvement (8→15fps), enabled 6-vehicle deployment
+- **Practice pitch:** 2 minutes
+
+**Story 6: Japanese Collaboration**
+- S: ESI nationwide Japanese customer support for 20+ years
+- T: Effective cross-cultural technical support
+- A: Adapted communication, built relationships, learning language
+- R: 26+ years successful collaboration
+- **Practice pitch:** 1 minute
+
+#### **Hour 4: Story Recording & Refinement (1:30-2:30 PM)**
+- [ ] Record yourself saying each story (voice memo on phone)
+- [ ] Listen back - too long? Too technical? Clear message?
+- [ ] Refine and re-record
+- [ ] Time each story (aim for 2-3 min)
+- [ ] Practice transitions between stories
+
+---
+
+### **BLOCK 3: Technical Deep Dive (2 hours) - 3:00 PM - 5:00 PM**
+
+#### **Hour 5: QA Fundamentals Refresh (3:00-4:00 PM)**
+
+**Testing Methodologies (30 min):**
+- [ ] Black-box testing - Input/output validation, no code knowledge
+- [ ] White-box testing - Code structure, coverage, path testing
+- [ ] Regression testing - Verify existing functionality after changes
+- [ ] **TDD** - Your preferred approach! Write tests first
+- [ ] BDD - Behavior-driven, Gherkin, user stories
+- [ ] Integration vs unit testing
+- [ ] System-level testing
+
+**Test Planning & Execution (15 min):**
+- [ ] Requirements analysis → test cases → execution → reporting
+- [ ] Test case design (equivalence partitioning, boundary value analysis)
+- [ ] Defect lifecycle: Found → Logged → Assigned → Fixed → Verified → Closed
+- [ ] Test coverage metrics (line, branch, path)
+- [ ] Risk-based testing prioritization
+
+**Functional Safety (15 min):**
+- [ ] What standards have you worked with? (IEC 61010, others?)
+- [ ] Unit validation process
+- [ ] System validation process
+- [ ] Verification vs validation
+- [ ] Safety integrity levels
+
+#### **Hour 6: pytest & Testing Frameworks (4:00-5:00 PM)**
+
+**GTest Deep Dive (20 min):**
+- [ ] What projects have you used GTest on?
+- [ ] Test fixtures and setup/teardown
+- [ ] Assertions (EXPECT vs ASSERT)
+- [ ] Parameterized tests
+- [ ] Test organization (test suites)
+- [ ] XML reporting (you mentioned this in resume!)
+- [ ] Integration with CMake/CTest
+
+**pytest Deep Dive (30 min):**
+- [ ] Fixtures (setup/teardown) - used in movie_db_qa
+- [ ] Parametrized testing
+- [ ] Mocking and patching (unittest.mock)
+- [ ] Assertions (assert keyword, pytest.raises)
+- [ ] Test discovery and organization
+- [ ] Markers (xfail, skip) - you used these!
+- [ ] pytest plugins (pytest-html, pytest-cov)
+- [ ] Conftest.py usage
+
+**Agile/SCRUM (10 min):**
+- [ ] Bi-weekly sprint structure
+- [ ] Sprint planning, daily standups, review, retrospective
+- [ ] Confluence for planning (create stories, track tasks)
+- [ ] Definition of Done (DoD) - include test automation
+- [ ] Velocity and burndown charts
+
+---
+
+### **BLOCK 4: Scenario Practice (1 hour) - 5:00 PM - 6:00 PM**
+
+#### **Hour 7: Walk Through Scenarios (5:00-6:00 PM)**
+
+**Practice these 4 scenarios OUT LOUD:**
+
+**Scenario 1: Test a robot picking system (15 min)**
+1. Clarify requirements (objects, environment, success criteria)
+2. Break down: Unit → Integration → System → Acceptance
+3. Test dimensions: Functional, Performance, Safety, Reliability, Edge cases
+4. Automation strategy: Regression automated, exploratory manual, HWIL simulation
+
+**Scenario 2: Debug intermittent robot failure (15 min)**
+1. Reproduce (patterns, logs, ROS bags)
+2. Isolate (HW vs SW, environment, communication)
+3. Debug (instrumentation, monitoring, component isolation)
+4. Fix (root cause → implement → regression test)
+5. Prevent (test case, monitoring, documentation)
+**Example:** DeepX 8fps issue
+
+**Scenario 3: Prioritize test coverage (15 min)**
+1. Risk assessment (safety-critical first!)
+2. Testing pyramid (many unit, fewer integration, few system)
+3. Coverage strategy (critical paths + error cases, then edge cases)
+4. Practical constraints (time, resources)
+**Example:** PreAct AEB prioritized safety testing
+
+**Scenario 4: Manual vs automated testing (15 min)**
+1. Automate: Regression, unit tests, API tests, simulation
+2. Manual: Exploratory, usability, initial features, physical validation
+3. Hybrid: Simulation bulk testing, hardware critical scenarios
+4. ROI: Automate if runs >5 times
+**Example:** TFS automated regression, PreAct manual Mcity validation
+
+---
+
+### **BLOCK 5: Company Research & Questions (45 min) - 6:00 PM - 6:45 PM**
+
+#### **Company Research (20 min)**
+- [ ] Rapyuta mission: Automate "demanding, dirty, dangerous" work
+- [ ] Core value: **Empathy** (emphasize this!)
+- [ ] rapyuta.io platform - cloud robotics, offload computation
+- [ ] ~110 employees (Tokyo + India)
+- [ ] Premier enterprise customers in Japan
+- [ ] Connected machines as familiar partners
+
+#### **Prepare Questions (25 min)**
+
+**Write down 5-7 questions:**
+
+**Technical:**
+1. What's the mix of simulation vs physical robot testing at Rapyuta?
+2. How do you validate cloud-robot integration in rapyuta.io platform?
+3. What are the biggest QA challenges for cloud robotics vs traditional?
+
+**Process:**
+4. How does QA collaborate across Tokyo and India offices?
+5. What does the development workflow look like? Sprint cadence?
+
+**Growth:**
+6. Career growth path for QA engineers at Rapyuta?
+7. Key skills for success in first 6 months?
+
+**Culture:**
+8. How does Rapyuta embody its empathy value day-to-day?
+
+---
+
+### **BLOCK 6: Final Prep (45 min) - 6:45 PM - 7:30 PM**
+
+#### **Logistics & Setup (6:45-7:00 PM)**
+- [ ] Test Microsoft Teams link
+- [ ] Camera working? Good angle? Lighting?
+- [ ] Microphone working? Background noise?
+- [ ] Quiet environment, door closed
+- [ ] Water nearby
+- [ ] Phone on silent
+
+#### **Materials Ready (7:00-7:10 PM)**
+- [ ] QUICK_REFERENCE.md open on second screen
+- [ ] Resume available
+- [ ] Job description available
+- [ ] Notebook for notes
+
+#### **Mental Preparation (7:10-7:30 PM)**
+- [ ] Review opening line
+- [ ] Review key talking points
+- [ ] Deep breathing exercises
+- [ ] Positive visualization
+- [ ] **You've got this!**
+
+---
+
+## 🎯 **Key Talking Points (Memorize!)**
+
+### **Opening Line:**
+"I'm Spencer Barrett - I've been a systems engineer for 20+ years building autonomous robotics systems, where testing and quality assurance have been a huge focus throughout my career. I love TDD and use GTest for all my C++ projects. I'm familiar with bi-weekly sprints and Agile planning using Confluence. I just completed your take-home QA automation project using pytest and Playwright, scoring 91/100. I'm excited to focus exclusively on quality engineering for robotics at Rapyuta."
+
+### **When Asked About QA Experience:**
+"Throughout my 20+ year career as a systems engineer, QA has been integral to everything I've built:
+- **TDD practitioner** - I love test-driven development and use GTest for all C++ projects
+- **Functional safety** - Led V-model testing for TÜV certification under IEC 61010, managing unit validation through system validation
+- **Test automation** - Achieved 238/238 test coverage, built HWIL testing infrastructure
+- **Agile/SCRUM** - Worked in bi-weekly sprints using Confluence for agile planning
+- **Hardware/software testing** - Real robot testing in physical environments, not just simulation
+
+Testing has been a HUGE focus as a systems engineer. Now I'm formalizing that expertise and focusing exclusively on QA, as demonstrated by my 91/100 score on your take-home project."
+
+### **Your 3 Strongest Differentiators:**
+1. **Movie_db_qa project** - Recent concrete proof (91/100, found 3 NEW defects!)
+2. **Systems engineering perspective** - 20+ years understanding what breaks in robotics
+3. **TDD + GTest expertise** - Love writing tests, not just running them
+
+---
+
+## ✅ **Success Checklist**
+
+**You'll know you're ready if:**
+- [ ] Can talk about movie_db_qa project for 3 minutes confidently
+- [ ] Have 7 STAR stories practiced and timed
+- [ ] Can explain GTest vs pytest differences
+- [ ] Can describe Agile/SCRUM experience with Confluence
+- [ ] Can walk through functional safety validation process
+- [ ] Have practiced all 4 scenarios out loud
+- [ ] Know 5-7 questions for interviewer
+- [ ] Teams setup tested and working
+
+---
+
+## 🚨 **If You Run Out of Time - Priority Order:**
+
+1. **MUST DO:** Practice movie_db_qa story (Story 0) - 30 min
+2. **MUST DO:** Practice opening line and QA experience response - 15 min
+3. **MUST DO:** Test Teams setup - 15 min
+4. **SHOULD DO:** Practice other STAR stories - 1 hour
+5. **SHOULD DO:** pytest/GTest refresh - 30 min
+6. **NICE TO HAVE:** Scenario practice - 30 min
+7. **NICE TO HAVE:** Company research - 20 min
+
+---
+
+**Interview: 7:30 PM PDT Tonight**
+
+**You've got this!** 🚀
